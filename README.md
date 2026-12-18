@@ -1,0 +1,63 @@
+
+# 🚀 DSA - LeetCode Solutions
+
+## 📌 About This Repository
+
+This repository contains my solutions to Data Structures and Algorithms (DSA) problems on LeetCode, primarily implemented in Java.
+
+The purpose of this repository is to improve my problem-solving skills, strengthen my understanding of algorithms, and prepare for technical interviews.
+
+## 👨‍💻 About Me
+
+- Name: Saksham Kohli
+- Education: B.Tech CSE, VIT Bhopal University
+- Aspiring Full Stack Developer
+- Passionate about Java, DSA and Web Development
+
+## 🛠️ Programming Language
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+## 📚 DSA Topics
+
+- Arrays
+- Strings
+- Linked Lists
+- Stack and Queue
+- Hashing
+- Binary Search
+- Sorting Algorithms
+- Two Pointers
+- Sliding Window
+- Recursion and Backtracking
+- Trees
+- Graphs
+- Greedy Algorithms
+- Dynamic Programming
+
+## 🏆 LeetCode Achievements
+
+- 100+ problems solved on LeetCode
+- 50 Days Badge 2026
+- Regular problem-solving practice
+
+## 🎯 Goals
+
+- Solve 500+ LeetCode problems.
+- Strengthen my Data Structures and Algorithms skills.
+- Improve time and space complexity optimization.
+- Maintain consistency in problem-solving.
+- Prepare for software development interviews.
+
+## 🔗 Connect With Me
+
+- [LeetCode](https://leetcode.com/u/sakshamkohli18/)
+- [GitHub](https://github.com/Saksham0503)
+
+## ⚙️ Automatic Synchronization
+
+This repository is automatically updated with accepted LeetCode solutions using LeetHub v2.
+
+---
+
+⭐ Consistency is the key to mastering Data Structures and Algorithms.
