@@ -84,6 +84,7 @@ This repository is automatically updated with accepted LeetCode solutions using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0303-range-sum-query-immutable](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0303-range-sum-query-immutable) |
 ## Hash Table
 |  |
@@ -94,8 +95,10 @@ This repository is automatically updated with accepted LeetCode solutions using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 ## Queue
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
