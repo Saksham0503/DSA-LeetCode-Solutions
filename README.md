@@ -68,6 +68,7 @@ This repository is automatically updated with accepted LeetCode solutions using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0303-range-sum-query-immutable) |
+| [0525-contiguous-array](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -76,6 +77,7 @@ This repository is automatically updated with accepted LeetCode solutions using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0303-range-sum-query-immutable) |
+| [0525-contiguous-array](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -89,6 +91,7 @@ This repository is automatically updated with accepted LeetCode solutions using 
 ## Hash Table
 |  |
 | ------- |
+| [0525-contiguous-array](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Stack
