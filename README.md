@@ -94,6 +94,7 @@ This repository is automatically updated with accepted LeetCode solutions using 
 | [0525-contiguous-array](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Stack
 |  |
 | ------- |
@@ -104,4 +105,8 @@ This repository is automatically updated with accepted LeetCode solutions using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
+## String
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Saksham0503/DSA-LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
